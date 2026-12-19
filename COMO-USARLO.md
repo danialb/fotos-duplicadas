@@ -1,6 +1,6 @@
 # Cómo se usa
 
-[Inicio](README.md) · [Instalar](INSTALAR.md) · **Cómo se usa** · [Órdenes](COMANDOS.md)
+[Inicio](README.md) · [Instalar](INSTALAR.md) · **Cómo se usa** · [Órdenes](COMANDOS.md) · [Cómo funciona](COMO-FUNCIONA.md)
 
 Busca ficheros repetidos y fotos parecidas en las carpetas que tú elijas y te las enseña en un visor con gráficos. **No borra, mueve ni cambia nada**, y no se conecta a Internet.
 

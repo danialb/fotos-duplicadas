@@ -59,6 +59,7 @@ El paso a paso, con la instalación de **ffmpeg** para los vídeos, está en **[
 - **[INSTALAR.md](INSTALAR.md)**: Python, ffmpeg, comprobar que funciona, actualizar y quitar.
 - **[COMO-USARLO.md](COMO-USARLO.md)**: el visor, apartado por apartado.
 - **[COMANDOS.md](COMANDOS.md)**: todas las órdenes, las variables y qué guarda.
+- **[COMO-FUNCIONA.md](COMO-FUNCIONA.md)**: cómo decide, qué te protege y el mapa del código.
 
 ## Privacidad
 

@@ -1,6 +1,6 @@
 # Comandos y opciones
 
-[Inicio](README.md) · [Instalar](INSTALAR.md) · [Cómo se usa](COMO-USARLO.md) · **Órdenes**
+[Inicio](README.md) · [Instalar](INSTALAR.md) · [Cómo se usa](COMO-USARLO.md) · **Órdenes** · [Cómo funciona](COMO-FUNCIONA.md)
 
 Todo desde PowerShell, en la carpeta del programa:
 ```powershell

@@ -1,5 +1,7 @@
 # Instalar
 
+[Inicio](README.md) · **Instalar** · [Cómo se usa](COMO-USARLO.md) · [Órdenes](COMANDOS.md) · [Cómo funciona](COMO-FUNCIONA.md)
+
 Necesitas Windows 10 u 11 y Python. **ffmpeg** es opcional, pero recomendable si tienes vídeos.
 
 ## 1. Python
