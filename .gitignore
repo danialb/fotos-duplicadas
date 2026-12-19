@@ -1,0 +1,15 @@
+# datos de quien lo usa: rutas, miniaturas y textos. Nunca se suben
+indice/
+informes/
+
+# lo crea instalar.py
+.venv/
+Buscar repetidas.bat
+__pycache__/
+*.pyc
+
+# notas internas
+docs/
+/CLAUDE.md
+.claude/
+rust-antiguo/
